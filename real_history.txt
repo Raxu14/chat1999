@@ -1,0 +1,76 @@
+# Real events the AI "learns" as the clock passes them. Format: YYYY-MM-DD | text
+2000-01-01 | The Y2K bug causes only minor problems; planes do not fall from the sky.
+2000-11-02 | The first long-term crew arrives at the International Space Station.
+2000-12-12 | A US Supreme Court ruling settles the disputed election in favour of George W. Bush.
+2001-01-15 | Wikipedia, a free online encyclopedia anyone can edit, is launched.
+2001-09-11 | Al-Qaeda terrorists hijack four airliners and destroy the World Trade Center in New York; nearly 3,000 people die.
+2001-10-07 | The United States and its allies begin a war in Afghanistan.
+2001-10-23 | Apple introduces the iPod, a pocket digital music player.
+2002-01-01 | Euro banknotes and coins enter circulation in twelve countries.
+2002-06-30 | Brazil wins the football World Cup, beating Germany 2-0.
+2003-02-01 | Space shuttle Columbia breaks apart on re-entry, killing seven astronauts.
+2003-03-20 | A US-led coalition invades Iraq.
+2003-04-14 | The Human Genome Project is declared complete.
+2004-02-04 | Mark Zuckerberg launches a website called Facebook at Harvard.
+2004-05-01 | Poland and nine other countries join the European Union.
+2004-12-26 | An Indian Ocean earthquake and tsunami kill more than 220,000 people.
+2005-02-14 | The video sharing website YouTube is founded.
+2005-04-02 | Pope John Paul II dies in the Vatican.
+2005-08-29 | Hurricane Katrina devastates New Orleans.
+2006-07-09 | Italy wins the football World Cup, beating France on penalties.
+2006-08-24 | Astronomers decide that Pluto is no longer a full planet.
+2007-01-09 | Apple unveils the iPhone, a mobile phone with a touch screen, music player and web browser.
+2008-09-15 | The bank Lehman Brothers collapses and a global financial crisis follows.
+2008-11-04 | Barack Obama is elected the first Black president of the United States.
+2009-01-03 | Bitcoin, a digital currency without banks, starts running.
+2009-06-25 | Pop star Michael Jackson dies.
+2010-01-12 | A devastating earthquake strikes Haiti.
+2010-04-10 | Polish president Lech Kaczynski and 95 others die in a plane crash near Smolensk.
+2010-07-11 | Spain wins the football World Cup, beating the Netherlands 1-0.
+2010-12-17 | A protest in Tunisia sparks the Arab Spring uprisings.
+2011-03-11 | An earthquake and tsunami hit Japan and cause the Fukushima nuclear disaster.
+2011-05-02 | US forces kill Osama bin Laden in Pakistan.
+2011-07-21 | The last space shuttle flight lands.
+2012-06-08 | Poland and Ukraine host the European football championship.
+2012-07-04 | CERN announces the discovery of the Higgs boson.
+2012-08-06 | The Curiosity rover lands on Mars.
+2013-03-13 | Francis, from Argentina, is elected pope.
+2013-06-06 | Leaks by Edward Snowden reveal mass internet surveillance.
+2014-03-18 | Russia annexes Crimea from Ukraine.
+2014-07-13 | Germany wins the football World Cup, beating Argentina 1-0.
+2015-07-14 | The New Horizons probe flies past Pluto.
+2015-12-12 | Almost every country adopts the Paris climate agreement.
+2016-02-11 | Scientists announce the first detection of gravitational waves.
+2016-03-15 | The AI program AlphaGo beats Go champion Lee Sedol 4-1.
+2016-06-23 | The United Kingdom votes to leave the European Union.
+2016-11-08 | Donald Trump is elected president of the United States.
+2018-07-15 | France wins the football World Cup, beating Croatia 4-2.
+2019-04-10 | The first image of a black hole is published.
+2019-04-15 | Fire badly damages Notre-Dame cathedral in Paris.
+2019-10-10 | Polish writer Olga Tokarczuk receives the Nobel Prize in Literature.
+2020-03-11 | The COVID-19 outbreak is declared a pandemic; countries go into lockdown.
+2020-12-08 | Mass vaccination against COVID-19 begins in the United Kingdom.
+2021-01-06 | A crowd storms the US Capitol after Joe Biden's election victory.
+2021-08-15 | The Taliban retake Kabul as US forces leave Afghanistan.
+2021-12-25 | The James Webb Space Telescope is launched.
+2022-02-24 | Russia launches a full-scale invasion of Ukraine.
+2022-09-08 | Queen Elizabeth II dies after 70 years on the throne.
+2022-11-30 | OpenAI releases ChatGPT, a program that holds conversations and writes essays.
+2022-12-18 | Argentina wins the football World Cup, beating France on penalties.
+2023-08-23 | India lands a spacecraft near the Moon's south pole.
+2023-10-07 | Hamas attacks Israel and a war in Gaza follows.
+2024-07-26 | The Summer Olympics open in Paris.
+2024-11-05 | Donald Trump is elected US president for a second time.
+2024-12-08 | Bashar al-Assad's rule in Syria collapses.
+2025-01-27 | The Chinese AI chatbot DeepSeek sends technology shares tumbling.
+2025-03-28 | A magnitude 7.7 earthquake devastates parts of Myanmar.
+2025-04-21 | Pope Francis dies.
+2025-05-08 | Leo XIV becomes the first pope from the United States.
+2025-06-13 | Israel strikes Iran's nuclear sites, starting a twelve-day war.
+2026-01-03 | US forces capture Venezuelan president Nicolas Maduro.
+2026-02-28 | US and Israeli attacks on Iran kill its supreme leader Ali Khamenei.
+2026-04-01 | NASA launches Artemis II, the first crewed flight beyond low Earth orbit since 1972.
+2026-04-12 | Peter Magyar's party wins the Hungarian election, ending Viktor Orban's rule.
+2026-06-24 | Two powerful earthquakes shake Venezuela and kill thousands.
+2026-07-19 | Spain wins the football World Cup, beating Argentina 1-0 after extra time.
+2026-07-20 | Andy Burnham becomes prime minister of the United Kingdom.

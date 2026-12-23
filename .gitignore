@@ -1,0 +1,10 @@
+# Private: your key, chats and world. Never commit these.
+api_key.txt
+chats.json
+chats.broken.json
+timeline.json
+timeline.broken.json
+future_news.txt
+*.tmp
+.env
+__pycache__/
